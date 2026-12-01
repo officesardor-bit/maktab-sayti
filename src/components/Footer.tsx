@@ -23,10 +23,10 @@ export default function Footer() {
   return (
     <footer
       id="boglanish"
-      className="bg-[#0C2540] text-white pt-14 pb-8 border-t border-white/10"
+      className="bg-[#0C2540] text-white pt-10 pb-6 sm:pt-14 sm:pb-8 border-t border-white/10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch">
+        <div className="grid grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-12 lg:items-stretch">
           {/* Left: Contact Info & Socials */}
           <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
             <div>
@@ -147,7 +147,7 @@ export default function Footer() {
 
           {/* Right: Interactive Map Placeholder */}
           <div className="lg:col-span-7">
-            <div className="relative h-72 sm:h-80 w-full overflow-hidden rounded-[16px] border border-white/15 bg-[#E6F1FC] shadow-lg">
+            <div className="relative h-64 sm:h-80 w-full overflow-hidden rounded-[16px] border border-white/15 bg-[#E6F1FC] shadow-lg">
               {/* Stylized Interactive Map Vector Layer */}
               <div
                 className="h-full w-full transition-transform duration-300 ease-out"
@@ -274,10 +274,10 @@ export default function Footer() {
               </div>
 
               {/* Bottom Map Action Bar */}
-              <div className="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 rounded-[12px] bg-white/95 px-3.5 py-2.5 text-[#0C2540] shadow-md backdrop-blur-xs">
-                <div className="flex items-center gap-2 text-xs font-semibold">
+              <div className="absolute bottom-2.5 left-2.5 right-2.5 sm:bottom-3 sm:left-3 sm:right-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 rounded-[12px] bg-white/95 px-3 py-2 sm:px-3.5 sm:py-2.5 text-[#0C2540] shadow-md backdrop-blur-xs">
+                <div className="flex items-center gap-2 text-xs font-semibold min-w-0">
                   <MapPin className="h-4 w-4 text-[#0088FF] shrink-0" />
-                  <span className="truncate max-w-[260px] sm:max-w-none">
+                  <span className="truncate">
                     {SCHOOL_INFO.address}
                   </span>
                 </div>
@@ -285,7 +285,7 @@ export default function Footer() {
                   href="https://maps.google.com/?q=Tashkent+Yunusabad"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#0088FF] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#0073d6] transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-[8px] bg-[#0088FF] px-3 py-2 sm:py-1.5 text-xs font-bold text-white hover:bg-[#0073d6] transition-colors shrink-0"
                 >
                   <Navigation className="h-3.5 w-3.5" />
                   Xaritada ochish

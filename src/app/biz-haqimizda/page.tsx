@@ -84,7 +84,7 @@ export default function AboutPage() {
                 <img
                   src="/images/school-building.jpg"
                   alt="N1 IDUM maktab binosi"
-                  className="h-72 w-full object-cover sm:h-96"
+                  className="h-56 w-full object-cover sm:h-96"
                 />
               </div>
             </div>
@@ -202,7 +202,7 @@ export default function AboutPage() {
             <img
               src="/images/school-team.jpg"
               alt="N1 IDUM maktab jamoasi umumiy surati"
-              className="h-64 w-full object-cover sm:h-[420px] lg:h-[480px]"
+              className="h-52 w-full object-cover sm:h-[420px] lg:h-[480px]"
             />
           </div>
         </div>

@@ -39,33 +39,33 @@ export default function Hero() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#CBE6FF] via-[#E5F2FF] to-[#F5F8FC] pt-10 pb-14 sm:pt-14 sm:pb-16 lg:pt-16 lg:pb-20">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#CBE6FF] via-[#E5F2FF] to-[#F5F8FC] pt-7 pb-10 sm:pt-14 sm:pb-16 lg:pt-16 lg:pb-20">
         {/* Soft decorative ambient shapes */}
         <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-[#0088FF]/10 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-[#FFB800]/15 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 items-center gap-7 sm:gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Left Content */}
-            <div className="lg:col-span-6 space-y-6">
+            <div className="lg:col-span-6 space-y-4 sm:space-y-6">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/85 px-3.5 py-1.5 text-xs font-bold text-[#0088FF] shadow-xs backdrop-blur-xs">
                 <Sparkles className="h-3.5 w-3.5 text-[#FFB800]" />
                 <span>{HERO_BADGES[activeDot]}</span>
               </div>
 
-              <h1 className="text-3xl font-extrabold tracking-tight text-[#0C2540] sm:text-4xl lg:text-[46px] lg:leading-[1.15]">
+              <h1 className="text-[28px] leading-[1.18] font-extrabold tracking-tight text-[#0C2540] sm:text-4xl lg:text-[46px] lg:leading-[1.15]">
                 {HERO_DATA.title}
               </h1>
 
-              <p className="max-w-xl text-base leading-relaxed text-[#0C2540]/80 sm:text-lg">
+              <p className="max-w-xl text-sm leading-relaxed text-[#0C2540]/80 sm:text-lg">
                 {HERO_DATA.subtitle}
               </p>
 
               {/* Action Buttons */}
-              <div className="flex flex-wrap items-center gap-3.5 pt-1">
+              <div className="flex flex-col min-[420px]:flex-row flex-wrap items-stretch min-[420px]:items-center gap-3 pt-1">
                 <Link
                   href="/biz-haqimizda"
-                  className="inline-flex items-center gap-2 rounded-[10px] bg-[#FFB800] px-6 py-3.5 text-sm font-bold text-[#0C2540] shadow-sm transition-all duration-200 hover:bg-[#e5a600] hover:-translate-y-0.5"
+                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[10px] bg-[#FFB800] px-6 py-3 text-sm font-bold text-[#0C2540] shadow-sm transition-all duration-200 hover:bg-[#e5a600] active:scale-[0.99]"
                 >
                   {HERO_DATA.primaryCta}
                   <ArrowRight className="h-4 w-4" />
@@ -77,7 +77,7 @@ export default function Hero() {
                     setTourIndex(0);
                     setTourOpen(true);
                   }}
-                  className="inline-flex items-center gap-2 rounded-[10px] border-2 border-[#0C2540]/20 bg-white/80 px-6 py-3 text-sm font-bold text-[#0C2540] backdrop-blur-xs transition-all duration-200 hover:border-[#0088FF] hover:bg-white hover:text-[#0088FF] hover:-translate-y-0.5 cursor-pointer"
+                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[10px] border-2 border-[#0C2540]/20 bg-white/80 px-6 py-2.5 text-sm font-bold text-[#0C2540] backdrop-blur-xs transition-all duration-200 hover:border-[#0088FF] hover:bg-white hover:text-[#0088FF] active:scale-[0.99] cursor-pointer"
                 >
                   <PlayCircle className="h-4 w-4 text-[#0088FF]" />
                   {HERO_DATA.secondaryCta}
@@ -85,7 +85,7 @@ export default function Hero() {
               </div>
 
               {/* Carousel indicator dots matching reference */}
-              <div className="flex items-center gap-2 pt-3">
+              <div className="flex items-center gap-2 pt-1 sm:pt-3">
                 {HERO_BADGES.map((label, idx) => (
                   <button
                     key={label}
@@ -109,15 +109,15 @@ export default function Hero() {
                   <img
                     src={HERO_DATA.collageImage}
                     alt="N1 IDUM maktabi o'quvchilari"
-                    className="h-[300px] w-full object-cover object-top sm:h-[380px] lg:h-[410px]"
+                    className="h-[240px] w-full object-cover object-top sm:h-[360px] lg:h-[410px]"
                   />
                   {/* Subtle bottom gradient overlay */}
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#0C2540]/35 to-transparent" />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 sm:h-20 bg-gradient-to-t from-[#0C2540]/35 to-transparent" />
                 </div>
 
                 {/* Clean collage accent mini-card */}
-                <div className="absolute -bottom-4 left-4 sm:left-6 flex items-center gap-3 rounded-[14px] border border-[#E2ECF5] bg-white px-4 py-3 shadow-lg">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-[#0088FF]/10 text-[#0088FF]">
+                <div className="mt-3 sm:mt-0 sm:absolute sm:-bottom-4 sm:left-6 flex items-center gap-3 rounded-[14px] border border-[#E2ECF5] bg-white px-4 py-3 shadow-md sm:shadow-lg">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-[#0088FF]/10 text-[#0088FF]">
                     <Compass className="h-5 w-5" />
                   </div>
                   <div>
@@ -138,11 +138,11 @@ export default function Hero() {
       {/* Virtual Tour Modal */}
       {tourOpen && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-[#0C2540]/70 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-[#0C2540]/70 p-3 sm:p-4 backdrop-blur-xs"
           onClick={() => setTourOpen(false)}
         >
           <div
-            className="w-full max-w-2xl overflow-hidden rounded-[16px] bg-white shadow-2xl"
+            className="w-full max-w-2xl max-h-[90dvh] overflow-y-auto rounded-[16px] bg-white shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4">

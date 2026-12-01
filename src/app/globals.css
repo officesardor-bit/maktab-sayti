@@ -18,12 +18,15 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
   background-color: #F5F8FC;
   color: #0C2540;
   font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
 }
 
 /* Custom subtle scrollbars and smooth transitions */
@@ -33,7 +36,9 @@ body {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.card-surface:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 30px -8px rgba(12, 37, 64, 0.14);
+@media (hover: hover) {
+  .card-surface:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px -8px rgba(12, 37, 64, 0.14);
+  }
 }

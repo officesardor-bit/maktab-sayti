@@ -43,12 +43,12 @@ export default function AdmissionPage() {
       <section className="py-12 sm:py-16 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           {/* O'quvchilarni qabul qilish shartlari & Kerakli hujjatlar */}
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-6 rounded-[16px] border border-[#E2ECF5] bg-[#F5F8FC] p-6 sm:p-8">
+          <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-6 rounded-[16px] border border-[#E2ECF5] bg-[#F5F8FC] p-5 sm:p-8">
               <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-[12px] bg-[#0088FF]/10 text-[#0088FF]">
                 <ClipboardCheck className="h-5 w-5" />
               </div>
-              <h2 className="text-2xl font-extrabold text-[#0C2540]">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#0C2540]">
                 O&apos;quvchilarni qabul qilish shartlari
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#0C2540]/80 sm:text-base">
@@ -67,11 +67,11 @@ export default function AdmissionPage() {
               </div>
             </div>
 
-            <div className="lg:col-span-6 rounded-[16px] border border-[#DCEBFF] bg-[#EEF6FF] p-6 sm:p-8">
+            <div className="lg:col-span-6 rounded-[16px] border border-[#DCEBFF] bg-[#EEF6FF] p-5 sm:p-8">
               <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-[12px] bg-white text-[#0088FF] shadow-xs">
                 <FileText className="h-5 w-5" />
               </div>
-              <h2 className="text-2xl font-extrabold text-[#0C2540]">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#0C2540]">
                 Kerakli hujjatlar
               </h2>
               <p className="mt-1.5 text-sm text-[#0C2540]/75">
@@ -111,7 +111,7 @@ export default function AdmissionPage() {
             <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
               {ADMISSION_STEPS.map((item, idx) => (
                 <div key={item.step} className="relative flex items-stretch">
-                  <div className="card-surface flex w-full flex-col justify-between rounded-[16px] border border-[#DCEBFF] bg-[#F5F8FC] p-6">
+                  <div className="card-surface flex w-full flex-col justify-between rounded-[16px] border border-[#DCEBFF] bg-[#F5F8FC] p-4 sm:p-6">
                     <div>
                       <div className="flex items-center justify-between">
                         <span className="inline-flex h-10 w-10 items-center justify-center rounded-[10px] bg-[#0088FF] text-sm font-extrabold text-white shadow-xs">

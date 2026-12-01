@@ -21,13 +21,13 @@ export default function Teachers() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
           {TEACHERS.map((teacher) => (
             <article
               key={teacher.id}
               className="card-surface overflow-hidden rounded-[16px] border border-[#E2ECF5] bg-[#F5F8FC] text-center"
             >
-              <div className="relative h-56 w-full overflow-hidden bg-gradient-to-b from-[#DCEEFF] to-[#EEF6FF]">
+              <div className="relative h-36 sm:h-56 w-full overflow-hidden bg-gradient-to-b from-[#DCEEFF] to-[#EEF6FF]">
                 <img
                   src={teacher.image}
                   alt={`${teacher.name} — ${teacher.subject} o'qituvchisi`}
@@ -35,16 +35,16 @@ export default function Teachers() {
                 />
               </div>
 
-              <div className="bg-white p-5">
-                <h3 className="text-lg font-extrabold text-[#0C2540]">
+              <div className="bg-white p-3 sm:p-5">
+                <h3 className="text-sm sm:text-lg font-extrabold text-[#0C2540] truncate">
                   {teacher.name}
                 </h3>
-                <p className="mt-1 inline-block rounded-full bg-[#0088FF]/10 px-3 py-0.5 text-xs font-bold text-[#0088FF]">
+                <p className="mt-1 inline-block rounded-full bg-[#0088FF]/10 px-2.5 sm:px-3 py-0.5 text-[11px] sm:text-xs font-bold text-[#0088FF]">
                   {teacher.subject}
                 </p>
-                <div className="mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-500">
-                  <Award className="h-3.5 w-3.5 text-[#FFB800]" />
-                  <span>
+                <div className="mt-2 sm:mt-3 flex items-center justify-center gap-1 text-[10.5px] sm:text-xs text-slate-500">
+                  <Award className="h-3.5 w-3.5 shrink-0 text-[#FFB800]" />
+                  <span className="line-clamp-1">
                     {teacher.qualification} • {teacher.experience}
                   </span>
                 </div>

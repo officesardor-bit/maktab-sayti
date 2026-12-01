@@ -27,7 +27,7 @@ export default function Gallery() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
             {GALLERY_ITEMS.map((item) => (
               <button
                 key={item.id}
@@ -35,21 +35,21 @@ export default function Gallery() {
                 onClick={() => setActiveImage(item)}
                 className="card-surface group relative overflow-hidden rounded-[16px] border border-[#E2ECF5] bg-white text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0088FF]"
               >
-                <div className="relative h-56 w-full overflow-hidden bg-slate-100">
+                <div className="relative h-36 sm:h-56 w-full overflow-hidden bg-slate-100">
                   <img
                     src={item.image}
                     alt={item.title}
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0C2540]/75 via-[#0C2540]/15 to-transparent opacity-90 transition-opacity" />
-                  <span className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-[#0C2540] opacity-0 shadow-sm transition-opacity duration-200 group-hover:opacity-100">
-                    <Expand className="h-4 w-4" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0C2540]/80 via-[#0C2540]/15 to-transparent opacity-90 transition-opacity" />
+                  <span className="absolute right-2.5 top-2.5 sm:right-3 sm:top-3 flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-full bg-white/90 text-[#0C2540] opacity-100 sm:opacity-0 shadow-sm transition-opacity duration-200 sm:group-hover:opacity-100">
+                    <Expand className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                   </span>
-                  <div className="absolute bottom-3 left-3 right-3 text-white">
-                    <span className="inline-block rounded-md bg-[#FFB800] px-2 py-0.5 text-[10px] font-extrabold text-[#0C2540]">
+                  <div className="absolute bottom-2.5 left-2.5 right-2.5 sm:bottom-3 sm:left-3 sm:right-3 text-white">
+                    <span className="inline-block rounded-md bg-[#FFB800] px-1.5 sm:px-2 py-0.5 text-[9.5px] sm:text-[10px] font-extrabold text-[#0C2540]">
                       {item.category}
                     </span>
-                    <p className="mt-1 text-sm font-bold leading-snug">
+                    <p className="mt-1 text-xs sm:text-sm font-bold leading-snug line-clamp-2">
                       {item.title}
                     </p>
                   </div>
@@ -63,11 +63,11 @@ export default function Gallery() {
       {/* Lightbox Modal */}
       {activeImage && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-[#0C2540]/80 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-[#0C2540]/80 p-3 sm:p-4 backdrop-blur-xs"
           onClick={() => setActiveImage(null)}
         >
           <div
-            className="relative w-full max-w-3xl overflow-hidden rounded-[16px] bg-white shadow-2xl"
+            className="relative w-full max-w-3xl max-h-[90dvh] overflow-y-auto rounded-[16px] bg-white shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button

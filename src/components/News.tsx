@@ -118,11 +118,11 @@ export default function News() {
       {/* News Detail Modal */}
       {selectedNews && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-[#0C2540]/65 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-[#0C2540]/65 p-3 sm:p-4 backdrop-blur-xs"
           onClick={() => setSelectedNews(null)}
         >
           <div
-            className="w-full max-w-lg overflow-hidden rounded-[16px] bg-white shadow-2xl"
+            className="w-full max-w-lg max-h-[90dvh] overflow-y-auto rounded-[16px] bg-white shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative h-56 w-full bg-slate-100">

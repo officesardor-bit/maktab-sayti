@@ -55,8 +55,8 @@ export default function AdmissionForm() {
   };
 
   return (
-    <div className="rounded-[16px] border border-[#BFDDFB] bg-[#CBE6FF]/65 p-6 sm:p-8 shadow-[0_12px_32px_-12px_rgba(12,37,64,0.12)]">
-      <div className="mb-6">
+    <div className="rounded-[16px] border border-[#BFDDFB] bg-[#CBE6FF]/65 p-4 sm:p-8 shadow-[0_12px_32px_-12px_rgba(12,37,64,0.12)]">
+      <div className="mb-5 sm:mb-6">
         <h3 className="text-xl font-extrabold text-[#0C2540] sm:text-2xl">
           Onlayn ariza topshirish
         </h3>
@@ -112,10 +112,11 @@ export default function AdmissionForm() {
               id="studentName"
               type="text"
               required
+              autoComplete="name"
               value={studentName}
               onChange={(e) => setStudentName(e.target.value)}
               placeholder="Masalan: Karimov Azizbek"
-              className="w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-sm text-[#0C2540] placeholder:text-slate-400 focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
+              className="min-h-[48px] w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-base sm:text-sm text-[#0C2540] placeholder:text-slate-400 focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
             />
           </div>
 
@@ -133,7 +134,7 @@ export default function AdmissionForm() {
               value={parentName}
               onChange={(e) => setParentName(e.target.value)}
               placeholder="Masalan: Karimova Dilnoza"
-              className="w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-sm text-[#0C2540] placeholder:text-slate-400 focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
+              className="min-h-[48px] w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-base sm:text-sm text-[#0C2540] placeholder:text-slate-400 focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
             />
           </div>
         </div>
@@ -149,11 +150,13 @@ export default function AdmissionForm() {
             <input
               id="phone"
               type="tel"
+              inputMode="tel"
+              autoComplete="tel"
               required
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="+998 90 123 45 67"
-              className="w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-sm text-[#0C2540] placeholder:text-slate-400 focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
+              className="min-h-[48px] w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-base sm:text-sm text-[#0C2540] placeholder:text-slate-400 focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
             />
           </div>
 
@@ -169,7 +172,7 @@ export default function AdmissionForm() {
               required
               value={grade}
               onChange={(e) => setGrade(e.target.value)}
-              className="w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-sm text-[#0C2540] focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
+              className="min-h-[48px] w-full rounded-[10px] border border-[#C6DCF2] bg-white px-4 py-3 text-base sm:text-sm text-[#0C2540] focus:border-[#0088FF] focus:outline-none focus:ring-2 focus:ring-[#0088FF]/20"
             >
               <option value="">Sinfni tanlang</option>
               {GRADES.map((item) => (
@@ -185,7 +188,7 @@ export default function AdmissionForm() {
           <button
             type="submit"
             disabled={submitting}
-            className="flex w-full items-center justify-center gap-2 rounded-[10px] bg-[#0C2540] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#153a63] disabled:opacity-70 cursor-pointer"
+            className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#0C2540] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#153a63] active:scale-[0.99] disabled:opacity-70 cursor-pointer"
           >
             {submitting ? (
               <>
