@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#EAF4FF"/>
+  <rect x="45" y="45" width="510" height="310" rx="18" fill="#FFFFFF" stroke="#CBE2FA" stroke-width="3"/>
+  <circle cx="190" cy="175" r="34" fill="#0088FF" fill-opacity="0.18"/>
+  <circle cx="300" cy="155" r="40" fill="#FFB800" fill-opacity="0.28"/>
+  <circle cx="410" cy="175" r="34" fill="#0C2540" fill-opacity="0.15"/>
+  <circle cx="190" cy="162" r="18" fill="#0C2540"/>
+  <circle cx="300" cy="142" r="22" fill="#0088FF"/>
+  <circle cx="410" cy="162" r="18" fill="#0C2540"/>
+  <path d="M150 250 C150 212, 230 212, 230 250 Z" fill="#0088FF"/>
+  <path d="M250 250 C250 202, 350 202, 350 250 Z" fill="#0C2540"/>
+  <path d="M370 250 C370 212, 450 212, 450 250 Z" fill="#FFB800"/>
+  <text x="300" y="305" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#0C2540">OCHIQ MULOQOT VA HAMKORLIK</text>
+</svg>

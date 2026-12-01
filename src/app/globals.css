@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #0C2540;
+  --color-accent: #0088FF;
+  --color-cta: #FFB800;
+  --color-bg-light: #F5F8FC;
+  --color-white: #FFFFFF;
+}
+
+@theme inline {
+  --color-primary: #0C2540;
+  --color-accent: #0088FF;
+  --color-cta: #FFB800;
+  --color-bg-light: #F5F8FC;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F5F8FC;
+  color: #0C2540;
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* Custom subtle scrollbars and smooth transitions */
+.card-surface {
+  border-radius: 16px;
+  box-shadow: 0 6px 24px -6px rgba(12, 37, 64, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-surface:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px -8px rgba(12, 37, 64, 0.14);
+}

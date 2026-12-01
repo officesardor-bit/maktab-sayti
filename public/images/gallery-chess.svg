@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#E8F4FF"/>
+  <rect x="45" y="45" width="510" height="310" rx="18" fill="#FFFFFF" stroke="#CBE2FA" stroke-width="3"/>
+  <g transform="translate(110,115)">
+    <rect width="160" height="160" rx="10" fill="#0C2540"/>
+    <rect x="0" y="0" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="80" y="0" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="40" y="40" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="120" y="40" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="0" y="80" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="80" y="80" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="40" y="120" width="40" height="40" fill="#DCEEFF"/>
+    <rect x="120" y="120" width="40" height="40" fill="#DCEEFF"/>
+    <circle cx="60" cy="60" r="14" fill="#FFB800"/>
+    <circle cx="100" cy="100" r="14" fill="#0088FF"/>
+  </g>
+  <text x="405" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0C2540">SHAXMAT KLUBI</text>
+  <text x="405" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#0088FF">Tuman va shahar chempionlari</text>
+</svg>

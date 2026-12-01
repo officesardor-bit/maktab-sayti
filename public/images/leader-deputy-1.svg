@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4F2FF"/>
+      <stop offset="100%" stop-color="#F5F8FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="280" fill="url(#bg)"/>
+  <circle cx="265" cy="48" r="36" fill="#FFFFFF" fill-opacity="0.38"/>
+  <circle cx="52" cy="230" r="44" fill="#0088FF" fill-opacity="0.08"/>
+  <path d="M84 280 C84 205, 118 168, 160 168 C202 168, 236 205, 236 280 Z" fill="#173A5E"/>
+  <polygon points="145,168 160,218 175,168" fill="#FFFFFF"/>
+  <path d="M145 168 Q160 178 175 168 L170 194 L150 194 Z" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="150" y="144" width="20" height="28" rx="8" fill="#F4C9AE"/>
+  <ellipse cx="160" cy="118" rx="28" ry="33" fill="#F4C9AE"/>
+  <path d="M126 118 C126 70, 194 70, 194 118 L198 158 C198 168, 186 172, 178 162 L176 125 L144 125 L142 162 C134 172, 122 168, 122 158 Z" fill="#2C221E"/>
+  <circle cx="149" cy="119" r="2.6" fill="#0C2540"/>
+  <circle cx="171" cy="119" r="2.6" fill="#0C2540"/>
+  
+  <path d="M151 132 Q160 139 169 132" fill="none" stroke="#9D5C4B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="16" y="16" rx="8" width="110" height="24" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="71" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0C2540">O'QUV ISHLARI</text>
+</svg>

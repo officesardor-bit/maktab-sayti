@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#E8F4FF"/>
+  <rect x="45" y="45" width="510" height="310" rx="18" fill="#FFFFFF" stroke="#CBE2FA" stroke-width="3"/>
+  <rect x="75" y="85" width="120" height="210" rx="8" fill="#0C2540"/>
+  <rect x="92" y="108" width="22" height="72" rx="3" fill="#0088FF"/>
+  <rect x="120" y="100" width="22" height="80" rx="3" fill="#FFB800"/>
+  <rect x="148" y="114" width="22" height="66" rx="3" fill="#6EC1FF"/>
+  <rect x="90" y="205" width="84" height="8" rx="4" fill="#2A4C73"/>
+  <rect x="90" y="225" width="24" height="52" rx="3" fill="#FFB800"/>
+  <rect x="120" y="220" width="24" height="57" rx="3" fill="#6EC1FF"/>
+  <rect x="150" y="232" width="24" height="45" rx="3" fill="#0088FF"/>
+  <rect x="235" y="230" width="280" height="22" rx="8" fill="#0088FF" fill-opacity="0.2"/>
+  <rect x="255" y="252" width="16" height="62" rx="4" fill="#0C2540"/>
+  <rect x="475" y="252" width="16" height="62" rx="4" fill="#0C2540"/>
+  <rect x="275" y="185" width="90" height="45" rx="8" fill="#0088FF"/>
+  <rect x="385" y="196" width="85" height="34" rx="6" fill="#FFB800"/>
+  <text x="375" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0C2540">KUTUBXONA MARKAZI</text>
+  <text x="375" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#0088FF">15 000+ elektron va bosma kitoblar</text>
+</svg>
